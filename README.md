@@ -16,7 +16,7 @@ Before running the script, ensure you have the following installed:
    Clone this repository to your local machine:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/brodrigues0ll/dokploy-stack-setup.git
    cd dokploy-stack
    ```
 
